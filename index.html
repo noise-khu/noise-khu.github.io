@@ -469,7 +469,8 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   .qa .no{font-size:16px;font-weight:600;letter-spacing:.12em;color:var(--mute);margin:0 0 4px 6px}
   .qa .msg{display:flex;flex-direction:column;gap:8px;opacity:0;transform:translateY(12px)}
   .qa .msg.q{align-self:flex-start;align-items:flex-start}.qa .msg.a{align-self:flex-end;align-items:flex-end}
-  .qa .card .msg{align-self:stretch}.qa .card .msg p{max-width:88%}
+  .qa .card .msg{align-self:stretch}.qa .card .msg p{width:86%;max-width:86%;box-sizing:border-box}
+  .qa .card .msg.q p{min-height:calc(2.9em + 30px)}.qa .card .msg.a p{min-height:calc(4.35em + 30px)}
   .qa .msg p{margin:0;font-size:25px;line-height:1.45;padding:15px 22px;border-radius:22px;max-width:88%;word-break:keep-all}
   .qa .msg.q p{background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.04);color:var(--ink);border-bottom-left-radius:6px}
   .qa .msg.a p{background:#2f6f77;color:#fff;border-bottom-right-radius:6px}
