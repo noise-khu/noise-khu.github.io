@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>층간소음 프로젝션 맵핑</title>
-<meta name="claude:search" content="층간소음을 주제로 한 공간 프로젝션 맵핑 작품의 발표 슬라이드. 좌우 클릭이나 방향키로 넘기며 기획, 컨셉과 스토리, 제작 과정, 완성 영상 순서로 봅니다. 밝은 회색 카드 위에 따뜻한 창문 빛과 붉은 소음 색을 쓴 발표 자료입니다.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -95,7 +94,7 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
     <span class="pill"><span class="d" style="background:var(--amber)"></span>공간 프로젝션 맵핑 기반 공익광고 <span class="d" style="background:var(--red)"></span></span>
   </div>
   <h1 class="h-xl" style="position:absolute;left:0;right:0;top:250px;text-align:center;font-size:118px" data-in>하나의 아파트,<br><span class="g">서로 다른 일상</span></h1>
-  <div class="team" data-in><b>뉴미디어표현기법</b><span>나지은 · 서영서 · 심효원 · 이지애 · 허웅현</span></div>
+  <div class="team" data-in><b>뉴미디어표현기법</b><span>서영서 · 나지은 · 심효원 · 이지애 · 허웅현</span></div>
   <div style="position:absolute;left:0;right:0;top:668px;text-align:center" class="small" data-in>층간소음 · 704호 모퉁이 벽면</div>
   <style>.cover .team{position:absolute;left:0;right:0;top:552px;text-align:center}
   .cover .team b{display:block;font-size:17px;font-weight:600;letter-spacing:.16em;color:var(--mute);margin-bottom:12px}
@@ -390,7 +389,30 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   <style>.ef{position:absolute;left:940px;right:96px;top:600px;display:flex;align-items:center;gap:20px}.ef .ic{position:relative;flex:1;height:230px}.ef i{font-style:normal;font-size:40px;color:var(--red)}</style>
 </section>
 
-<!-- 13 연출 포인트 -->
+<!-- 13 장면별 제작 -->
+<section class="slide" data-nav="03">
+  <div class="kick" style="position:absolute;left:96px;top:150px" data-in><i></i>03 · 장면별 제작</div>
+  <div class="h-m" style="position:absolute;left:96px;top:205px;font-size:52px" data-in>장면마다 <span class="r" style="font-weight:400">다르게 푼</span> 제작 방법</div>
+  <div class="scs" data-in>
+    <div class="sc"><div class="no">01</div><div class="hd"><b>씬 2</b></div><p class="t">카메라가 위로 올라가며<br>집에 하나둘 불이 켜짐</p><img class="sbi" src="img/sb2.jpg"><p class="m">불 켜진 판과 꺼진 판을 <b>창문 단위로 합성</b>해 중간 키프레임 제작</p></div>
+    <div class="sc"><div class="no">02</div><div class="hd"><b>씬 6</b></div><p class="t">윗층 남자가 거인이 되어<br>양쪽 벽에서 발을 구름</p><img class="sbi" src="img/sb6.jpg"><p class="m">0.5초 만에 커지는 문제 → <b>중간 단계 키프레임</b>을 추가해 5초 + 5초로 나눠 생성</p></div>
+    <div class="sc"><div class="no">03</div><div class="hd"><b>씬 8 · 9</b></div><p class="t">아랫층이 거꾸로 뒤집혀<br>윗층으로 이동</p><img class="sbi" src="img/sb8.jpg"><p class="m">AI로 뒤집힌 영상 제작이 어려워 <b>상하 반전은 편집 단계에서</b> 처리</p></div>
+    <div class="sc"><div class="no">04</div><div class="hd"><b>씬 13</b></div><p class="t">기둥에 아파트 외벽<br>창문이 하나 보임</p><img class="sbi" src="img/sb13.jpg"><p class="m">씬 14의 외벽 이미지를 먼저 만든 뒤 <b>기둥만 보이도록 잘라</b> 사용</p></div>
+  </div>
+  <style>.scs{position:absolute;left:96px;right:96px;top:330px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+  .sc{background:rgba(255,255,255,.5);border-radius:26px;padding:34px 32px 36px;height:560px;box-sizing:border-box;position:relative;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+  .sc:before{content:"";position:absolute;left:32px;right:32px;top:0;height:3px;background:var(--red);opacity:.7;border-radius:0 0 3px 3px}
+  .sc .no{font-size:20px;color:var(--mute);letter-spacing:.08em}
+  .sc .hd{margin-top:22px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+  .sc .hd b{font-size:40px;font-weight:600;color:var(--ink)}
+  .sc .hd span{font-size:19px;color:#fff;background:#2f6f77;padding:5px 12px;border-radius:999px;white-space:nowrap}
+  .sc .t{margin:22px 0 0;font-size:27px;line-height:1.5;color:var(--ink);font-weight:500}
+  .sc .m{position:absolute;left:32px;right:32px;bottom:36px;margin:0;font-size:23px;line-height:1.6;color:#4b4f55;padding-top:22px;border-top:1px solid rgba(0,0,0,.1)}
+  .sc .m b{color:var(--red);font-weight:600}
+  .sc .sbi{display:block;width:100%;height:150px;object-fit:cover;border-radius:14px;margin-top:22px}</style>
+</section>
+
+<!-- 14 연출 포인트 -->
 <section class="slide" data-nav="03">
   <div class="kick" style="position:absolute;left:96px;top:150px" data-in><i></i>03 · 연출 포인트</div>
   <div class="pts" style="position:absolute;left:96px;top:210px;width:700px">
@@ -414,7 +436,7 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   .ptimg img.on{opacity:1;transform:none}</style>
 </section>
 
-<!-- 14 문제와 해결 -->
+<!-- 15 문제와 해결 -->
 <section class="slide qa" data-nav="03">
   <div class="kick" style="position:absolute;left:96px;top:150px" data-in><i></i>03 · 문제와 해결</div>
   <div class="hero">
@@ -465,7 +487,7 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   @keyframes pop{to{opacity:1;transform:none}}
   </style>
 </section>
-<!-- 15 완성 영상 -->
+<!-- 16 완성 영상 -->
 <section class="slide dark" data-nav="04" style="background:#0f1116">
   <div class="kick" style="position:absolute;left:96px;top:130px;color:#7d8590"><i></i>04 · 완성 영상</div>
   <div class="vbox" style="position:absolute;left:96px;right:96px;top:190px;bottom:70px">
@@ -479,7 +501,7 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   .vph b{display:block;font-size:64px;font-weight:300;letter-spacing:-.03em}.vph span{font-size:20px;color:#c3c8cf}</style>
 </section>
 
-<!-- 16 Making Film -->
+<!-- 17 Making Film -->
 <section class="slide dark" data-nav="04" style="background:#0f1116">
   <div class="kick" style="position:absolute;left:96px;top:130px;color:#7d8590"><i></i>04 · Making Film</div>
   <div class="vbox" style="position:absolute;left:96px;right:96px;top:190px;bottom:70px">
@@ -488,7 +510,7 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   </div>
 </section>
 
-<!-- 17 마무리 -->
+<!-- 18 마무리 -->
 <section class="slide" data-nav="04">
   <p class="body" style="position:absolute;left:0;right:0;top:150px;margin:auto;width:1180px;text-align:center;font-size:23px;color:var(--soft)" data-in>
     하나의 아파트에서 발생한 층간소음 갈등을 각 세대의 시점으로 보여주고, 마지막에는 아파트 전체로 시선을 확장해 소음의 가해자와 피해자가 서로 분리된 존재가 아니라 누구나 서로에게 영향을 줄 수 있다는 메시지를 전달한다.
@@ -497,76 +519,11 @@ td:first-child{font-weight:700;white-space:nowrap;width:70px}
   <p class="body" style="position:absolute;left:0;right:0;top:700px;text-align:center;font-size:27px;color:var(--soft)" data-in>나 또한 소음의 원인이 될 수 있다는 점을 인식하도록 유도 — 일방적인 비난보다 이해와 배려의 태도</p>
 </section>
 
-<!-- 18 감사합니다 -->
+<!-- 19 감사합니다 -->
 <section class="slide cover" data-nav="04">
   <h1 class="h-xl" style="position:absolute;left:0;right:0;top:300px;text-align:center;font-size:150px" data-in>감사합니다</h1>
-  <div class="team" style="top:540px" data-in><b>뉴미디어표현기법</b><span>나지은 · 서영서 · 심효원 · 이지애 · 허웅현</span></div>
+  <div class="team" style="top:540px" data-in><b>뉴미디어표현기법</b><span>서영서 · 나지은 · 심효원 · 이지애 · 허웅현</span></div>
   <div class="wave" data-in></div>
-</section>
-
-<!-- A1 -->
-<section class="slide ap" data-nav="부록">
-  <div class="kick" style="position:absolute;left:96px;top:130px"><i></i>부록 A1 · 장면별 제작 — 씬 1~8</div>
-  <div style="position:absolute;left:96px;right:96px;top:180px"><table>
-    <tr><th>장면</th><th>연출 내용</th><th>제작 방법</th><th>길이</th></tr>
-    <tr><td>1</td><td>불 꺼진 아파트, 인물이 현관으로 들어감</td><td>외관 이미지를 밤 버전으로 편집, 인물 합성 후 영상 생성</td><td>6초</td></tr>
-    <tr><td>2</td><td>카메라가 위로 올라가며 집에 하나둘 불이 켜짐</td><td>불 켜진 판과 꺼진 판을 창문 단위로 합성해 중간 키프레임 제작</td><td>10초</td></tr>
-    <tr><td>3</td><td>모든 집에 불이 켜지고 가족들이 각자 일상을 보냄</td><td>새 가족 구성으로 위층 외관을 다시 그림</td><td>15초</td></tr>
-    <tr><td>4</td><td>윗층 남자가 걸을 때마다 파동이 방 밖으로 퍼짐</td><td>실내 무드보드를 시작 프레임으로, 인물을 검은 실루엣으로 바꿔 생성</td><td>10초</td></tr>
-    <tr><td>5</td><td>윗층이 조금씩 커지며 내려오고, 아랫층 남자가 점점 신경 쓰임</td><td>끝 프레임은 윗층 영역만 1.2배 확대·하강시켜 직접 제작</td><td>10초</td></tr>
-    <tr><td>6</td><td>윗층 남자가 거인이 되어 양쪽 벽에서 발을 구름</td><td>중간 단계 키프레임을 추가해 5초 + 5초로 나눠 생성</td><td>6.3초</td></tr>
-    <tr><td>7</td><td>아랫층 남자가 벌떡 일어나는 순간 아랫층이 커지고, 기둥 문으로 나감</td><td>인물 동작만 AI로 생성하고, 아랫층 상승은 직접 합성</td><td>7.1초</td></tr>
-    <tr><td>8</td><td>아랫층은 거꾸로, 윗층은 그대로. 왼쪽으로 나가 윗층 오른쪽으로 들어옴</td><td>다리 높이 클로즈업 방을 만들어 아랫층은 상하 반전 합성</td><td>이미지 2장</td></tr>
-  </table></div>
-</section>
-
-<!-- A2 -->
-<section class="slide ap" data-nav="부록">
-  <div class="kick" style="position:absolute;left:96px;top:130px"><i></i>부록 A2 · 장면별 제작 — 씬 9~16</div>
-  <div style="position:absolute;left:96px;right:96px;top:180px"><table>
-    <tr><th>장면</th><th>연출 내용</th><th>제작 방법</th><th>길이</th></tr>
-    <tr><td>9</td><td>아랫층과 위층이 화면 밖으로 이동</td><td>위층·아래층 이미지에 캐릭터 시트 속 인물을 합성</td><td>6초</td></tr>
-    <tr><td>10</td><td>위층 집주인이 문을 쾅 닫고 들어감</td><td>배경 이미지에 포스트잇 이미지를 합성해 스타트·엔드 프레임으로 설정</td><td>10초</td></tr>
-    <tr><td>11</td><td>메모지가 우수수 떨어짐</td><td>씬 10의 엔드 프레임을 스타트 프레임으로 설정</td><td>15초</td></tr>
-    <tr><td>12</td><td>기둥에 아래층이 투사되며 층간소음에 고통받는 모습</td><td>무드보드를 바탕으로 기둥에 맞게 비율을 수정하여 영상화</td><td>10초</td></tr>
-    <tr><td>13</td><td>기둥에 아파트 외벽 창문이 하나 보임</td><td>씬 14의 외벽 이미지를 먼저 만든 뒤 기둥만 보이도록 잘라서 사용</td><td>10초</td></tr>
-    <tr><td>14</td><td>기둥에 창문이 여러 개 나타남</td><td>초반 씬 이미지를 레퍼런스로 시간대를 밤으로 변경</td><td>10초</td></tr>
-    <tr><td>15</td><td>창문이 점점 더 많이 나타남</td><td>창문이 없는 이미지와 있는 이미지를 스타트·엔드 프레임으로 제작</td><td>7.1초</td></tr>
-    <tr><td>16</td><td>창문에 붉은 조명이 켜지며 입주민들의 실루엣이 나타남</td><td>불이 꺼진 이미지와 켜진 이미지를 스타트·엔드 프레임으로 제작</td><td>5초</td></tr>
-  </table></div>
-</section>
-
-<!-- A3 -->
-<section class="slide ap" data-nav="부록">
-  <div class="kick" style="position:absolute;left:96px;top:130px"><i></i>부록 A3 · 문제와 해결 — 씬 1~8</div>
-  <div style="position:absolute;left:96px;right:96px;top:180px"><table>
-    <tr><th>장면</th><th>문제</th><th>해결</th></tr>
-    <tr><td>1</td><td>인물이 색 있는 모습이고 현관 앞에서 등장</td><td>검은 실루엣으로 바꾸고 화면 왼쪽에서 걸어오는 시작 프레임 재제작</td></tr>
-    <tr><td>2~3</td><td>불이 켜질 때 창문 외 부분까지 바뀔 위험</td><td>같은 구도의 판을 만들고 창문 영역만 합성</td></tr>
-    <tr><td>4~5</td><td>아랫층 남자의 눈이 하얗게 빛나 실루엣이 깨짐</td><td>눈 부분만 프레임마다 주변 색으로 메움</td></tr>
-    <tr><td>5</td><td>윗층 남자가 바닥이 아니라 창틀을 밟음</td><td>방 한가운데 바닥을 디디는 끝 프레임으로 재제작</td></tr>
-    <tr><td>6</td><td>0.5초 만에 거대한 다리로 바뀌어 부자연스러움</td><td>중간 단계 그림으로 5초 + 5초 나눠 점진적으로 커지게 함</td></tr>
-    <tr><td>6</td><td>중간 단계에서 왼쪽 방 가구가 사라짐</td><td>앞 장면 왼쪽 방을 같은 비율로 키워 합성</td></tr>
-    <tr><td>7</td><td>남자가 일어난 뒤 아랫층이 늦게 올라감</td><td>두 구간을 재타이밍해 동시에 일어나게 함</td></tr>
-    <tr><td>7</td><td>근육질 체형으로 바뀌고 집이 일그러짐</td><td>캐릭터 시트 기준으로 다시 그리고, 아랫층 상승은 한 덩어리로 직접 합성</td></tr>
-    <tr><td>7</td><td>문을 나갈 때 실루엣이 갈색으로 밝아짐</td><td>해당 구간을 잘라내고 0.16초 디졸브로 연결</td></tr>
-  </table></div>
-</section>
-
-<!-- A4 -->
-<section class="slide ap" data-nav="부록">
-  <div class="kick" style="position:absolute;left:96px;top:130px"><i></i>부록 A4 · 문제와 해결 — 씬 9~16</div>
-  <div style="position:absolute;left:96px;right:96px;top:180px"><table>
-    <tr><th>장면</th><th>문제</th><th>해결</th></tr>
-    <tr><td>9</td><td>AI로 거꾸로 뒤집힌 영상 제작이 어려움</td><td>영상을 만든 뒤 편집 단계에서 뒤집음</td></tr>
-    <tr><td>10</td><td>현관문 측면 구조와 인물 이동 방향을 이해 못 함</td><td>공간 이미지, 캐릭터 시트, 목표 자세를 각각 레퍼런스로 활용</td></tr>
-    <tr><td>11</td><td>포스트잇이 점진적으로 쌓이는 장면 필요</td><td>포스트잇 없는 이미지와 가득한 이미지를 각각 제작</td></tr>
-    <tr><td>12</td><td>전등만 흔들리면 소음의 영향이 약하게 느껴짐</td><td>조명 움직임이 인물과 공간 전체에 영향을 주도록 프롬프트 작성</td></tr>
-    <tr><td>13</td><td>창문 이미지가 기둥 비율과 맞지 않음</td><td>기둥 영역에 맞춘 별도의 창문 이미지 제작</td></tr>
-    <tr><td>14</td><td>창문의 개수와 배열이 임의로 변경됨</td><td>기존 아파트 이미지 기준으로 개수와 배치를 고정</td></tr>
-    <tr><td>15</td><td>여러 창문의 조명이 동시에 켜짐</td><td>한 번에 하나의 창문만 점등하도록 프롬프트 강조</td></tr>
-    <tr><td>16</td><td>종료 직전에 여러 창문이 동시에 켜짐</td><td>9.5초 이전에 점등을 완료하고 마지막 0.5초는 최종 이미지 유지</td></tr>
-  </table></div>
 </section>
 
 <canvas id="fx" width="1920" height="1080"></canvas>
@@ -581,7 +538,7 @@ addEventListener('resize',fit);fit();
 
 const slides=[...document.querySelectorAll('.slide')];
 const SEC=['01','02','03','04'],SECN={'01':'기획','02':'컨셉과 스토리','03':'제작 과정','04':'완성 영상'};
-const BODY=18;
+const BODY=19;
 slides.forEach((s,i)=>{
   const n=s.dataset.nav;const nav=document.createElement('div');nav.className='nav';
   const mid=SEC.map(k=>`<span data-sec="${k}" class="${n===k?'cur':''}">${k} ${SECN[k]}</span>`).join('');
